@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  llm:
+    build: .
+    volumes:
+      - .:/app
+    working_dir: /app
+    entrypoint: ["python"]

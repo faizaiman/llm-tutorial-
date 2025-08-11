@@ -3,7 +3,8 @@ import nltk
 import numpy as np 
 import pandas as pd
 
-print("TensorFlow version:", tf.__version__)
-print("NLTK version:", nltk.__version__)
-print("NumPy version:", np.__version__)
-print("Pandas version:", pd.__version__)
+nltk.download('brown')
+from nltk.corpus import brown
+data = brown.sents()
+
+print(data[:5])  # Display the first 5 sentences
